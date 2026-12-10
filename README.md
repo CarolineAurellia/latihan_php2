@@ -30,3 +30,5 @@ Website ini digunakan untuk melakukan simulasi proses login dengan fitur input u
 Project dijalankan menggunakan XAMPP dengan mengaktifkan Apache, kemudian mengakses file `login.php` melalui browser.
 
 **Local URL:** `http://localhost/pbw/latihan_php2/login.php`
+
+**Repository:** https://github.com/CarolineAurellia/latihan_php2
