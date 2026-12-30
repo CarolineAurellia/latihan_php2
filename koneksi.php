@@ -4,7 +4,7 @@ date_default_timezone_set('Asia/Jakarta');
 $servername = "localhost";
 $username = "root";
 $password = "";
-$db = "mydailyjournal"; //nama database
+$db = "webdailyjournalalin"; //nama database
 
 //create connection
 $conn = new mysqli($servername,$username,$password,$db);
